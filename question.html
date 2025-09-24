@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questions</title>
+    <link rel="stylesheet" type="text/css" href="./public/css/styles.css">
+    <script src="./public/js/app.js" defer></script>
+</head>
+
+<body>
+    <header id="header">
+        <div class="container">
+            <div>
+                <p>The State of Alabama</p>
+                <button type="button" id="hamburger">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav id="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="./montgomery.html">Montgomery</a>
+                <a href="./birmingham.html">Birmingham</a>
+                <a href="./huntsville.html">Huntsville</a>
+                <a href="#">Ask a Question</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container">
+            <h1 id="state-header">
+                Have a Question?
+            </h1>
+            <div id="information">
+                <form id="form" action="GET">
+                    <img id="state-map" src="./public/img/Seal_of_Alabama.svg" alt="Image of the Alabama state seal">
+                    <div class="input-div" id="inputs-container">
+                        <label for="first-name">First Name</label>
+                        <input class="inputs" id="first-name" name="first-name" type="text" placeholder="John" required>
+                        <label for="last-name">Last Name</label>
+                        <input class="inputs" id="last-name" name="last-name" type="text" placeholder="Doe" required>
+                        <label for="email">Email</label>
+                        <input class="inputs" id="email" name="email" type="email" placeholder="john@doe.com" required>
+                        <label for="email-verified">Verify Email</label>
+                        <input class="inputs" id="email-verified" name="email-verified" type="email"
+                            placeholder="john@doe.com" required>
+                    </div>
+                    <div class="input-div" id="question-box">
+                        <label for="question">Question</label>
+                        <textarea id="question" name="question" type="text" rows="25" cols="45" required></textarea>
+                    </div>
+                    <button id="button" type="button">Submit your Question</button>
+                </form>
+
+            </div>
+        </section>
+
+        <aside id="aside" class="container">
+            <h2 id="faq">Frequently Asked Questions</h2>
+
+            <div id="faquestions">
+                <ol>
+                    <li class="questions">Is Alabama actually a state?</li>
+                    <li class="questions">What's Alabama's State Bird?</li>
+                    <li class="questions">What is the physically largest city?</li>
+                </ol>
+                <ol id="answers">
+                    <li>Yes. Yes it is, somehow. At least it's not Mississippi.</li>
+                    <li>The Northern Flicker, also known as the Yellowhammer.</li>
+                    <li>Huntsville is the largest with a total area of 227.352 square miles.</li>
+                </ol>
+            </div>
+        </aside>
+    </main>
+
+    <footer id="footer">
+        <ul id="footer-links">
+            <li>Copyright Nick H</li>
+            <li>Terms of Use</li>
+            <li>Privacy Policy</li>
+        </ul>
+    </footer>
+</body>
+
+</html>
